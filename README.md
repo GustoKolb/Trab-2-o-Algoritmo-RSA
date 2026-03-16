@@ -20,7 +20,7 @@ O objetivo é explorar o funcionamento da criptografia RSA por meio de:
 
 As tarefas demonstram, na prática, os princípios fundamentais da criptografia de chave pública.
 
-O trabalho está disponível no [github](). Ao rodar o trabalho, cada atividade detalha seu foco, seus desdobramentos e suas observações.
+O trabalho está disponível no [github](https://github.com/GustoKolb/Trab-2-o-Algoritmo-RSA). Ao rodar o trabalho, cada atividade detalha seu foco, seus desdobramentos e suas observações.
 
 
 ---
